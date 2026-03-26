@@ -1,0 +1,22 @@
+# Ignore data
+data/
+examples/
+
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Models (if any)
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+venv/

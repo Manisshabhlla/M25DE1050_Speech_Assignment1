@@ -1,0 +1,14 @@
+dataset:
+  path: data/test-clean
+  n_mels: 80
+  seq_len: 200
+
+training:
+  batch_size: 8
+  epochs: 3
+  lr: 0.001
+  alpha: 0.1 
+
+model:
+  speaker_embedding_dim: 32
+  env_embedding_dim: 32
